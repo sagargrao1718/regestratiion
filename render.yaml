@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: online-student-registration
+    runtime: docker
+    plan: free
+    autoDeploy: true
